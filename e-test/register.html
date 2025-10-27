@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <title>Daftar Akaun</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e6f0ff;
+      display: flex; justify-content: center; align-items: center;
+      height: 100vh; margin: 0;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      width: 340px; text-align: center;
+    }
+    h2 { color: #0059b3; margin-bottom: 20px; }
+    input, select {
+      width: 100%; padding: 10px; margin-bottom: 15px;
+      border: 1px solid #b3c6ff; border-radius: 6px;
+    }
+    button {
+      width: 100%; padding: 10px;
+      background: #3399ff; border: none; border-radius: 6px;
+      color: white; font-size: 16px; cursor: pointer;
+    }
+    button:hover { background: #267acc; }
+    a { color: #0059b3; font-size: 14px; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body style="background-image: url('/IMG/BLUE.jpg'); 
+background-repeat: no-repeat; 
+background-size: cover;"></body>
+  <div class="container">
+    <h2>Daftar Akaun</h2>
+    <form>
+      <input type="text" placeholder="Nama Penuh" required>
+      <input type="email" placeholder="Emel" required>
+      <input type="password" placeholder="Kata Laluan" required>
+      <input type="password" placeholder="Sahkan Kata Laluan" required>
+      <select required>
+        <option value="">Pilih Peranan</option>
+        <option value="pelajar">Pelajar</option>
+        <option value="pensyarah">Pensyarah</option>
+      </select>
+      <button type="submit">Daftar</button>
+    </form>
+    <p style="margin-top:15px;">
+      Sudah ada akaun? <a href="index.html">Log Masuk</a>
+    </p>
+  </div>
+</body>
+</html>

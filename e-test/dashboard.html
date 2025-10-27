@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <title>Dashboard - Sistem E-Test</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #304a9c; /* biru background */
+      margin: 0;
+      color: #fff;
+    }
+
+    /* Navigation */
+    header {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      background: #304a9c;
+      padding: 20px;
+      gap: 20px;
+    }
+    header a {
+      background: #6d7fb3;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    header a.active {
+      background: #1a2b6d;
+      border: 2px solid #4d4dff;
+    }
+    header a:hover {
+      background: #1a2b6d;
+    }
+
+    /* Layout grid */
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      padding: 30px;
+    }
+
+    /* Card style */
+    .card {
+      background: white;
+      color: black;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    }
+    .card h2 {
+      margin-top: 0;
+      margin-bottom: 15px;
+      font-size: 18px;
+      text-align: left;
+    }
+
+    /* Special headings */
+    .pelajar h2 {
+      color: red;
+    }
+    .peperiksaan h2 {
+      color: lime;
+    }
+    .tugasan h2 {
+      color: orange;
+    }
+
+    /* Button style */
+    .btn {
+      background: #3399ff;
+      border: none;
+      color: white;
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 14px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background: #267acc;
+    }
+    .btn.selesai {
+      background: #3d3d3d;
+    }
+
+    /* Content rows */
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 0;
+      border-bottom: 1px solid #ddd;
+    }
+    .row:last-child {
+      border-bottom: none;
+    }
+
+    /* Footer logo style (kanan bawah) */
+    footer {
+      text-align: right;
+      padding: 10px 20px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <a href="#" class="active">Halaman</a>
+    <a href="#">Tentang Kami</a>
+    <a href="#">Peperiksaan</a>
+    <a href="#">Tugasan</a>
+    <a href="#">Semak Markah</a>
+    <a href="login.html" class="btn">Log Keluar</a>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <!-- Maklumat Pelajar -->
+    <div class="card pelajar">
+      <h2>MAKLUMAT PELAJAR</h2>
+      <p><strong>Nama Pelajar:</strong> ADRY BIN SUHAIZI</p>
+      <p><strong>NDP:</strong> 16125174</p>
+      <p><strong>Semester:</strong> 4</p>
+    </div>
+
+    <!-- Peperiksaan -->
+    <div class="card peperiksaan">
+      <h2>PEPERIKSAAN TERSEDIA</h2>
+      <div class="row">
+        <span>DEBIAN FINAL EXAM</span>
+        <a class="btn" href="#">JAWAB</a>
+      </div>
+      <div class="row">
+        <span>VB FINAL EXAM</span>
+        <a class="btn" href="#">JAWAB</a>
+      </div>
+      <div class="row">
+        <span>CSNP EXAM TEORI</span>
+        <a class="btn selesai" href="#">SELESAI</a>
+      </div>
+      <div class="row">
+        <span>NIMS TEORI</span>
+        <a class="btn selesai" href="#">SELESAI</a>
+      </div>
+    </div>
+
+    <!-- Tugasan -->
+    <div class="card tugasan">
+      <h2>TUGASAN TERSEDIA</h2>
+      <div class="row">
+        <span>TUGASAN DEBIAN</span>
+        <a class="btn" href="#">SEMAK</a>
+      </div>
+      <div class="row">
+        <span>TUGASAN VB</span>
+        <a class="btn" href="#">SEMAK</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © Sistem E-Test
+  </footer>
+</body>
+</html>

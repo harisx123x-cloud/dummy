@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <title>Log Masuk - Sistem E-Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-image: url('/IMG/BLUE.jpg'); 
+background-repeat: no-repeat; 
+background-size: cover;"></body>
+    
+  <div class="login-container">
+    <h2>Sistem Peperiksaan Online</h2>
+    <form>
+      <label for="role" style="display:block; margin-bottom:8px;">Log Masuk Sebagai</label>
+      <select id="role" name="role" required style="background-color:#007bff; color:#fff; border:none; padding:8px; border-radius:4px; margin-bottom:18px; display:block; width:100%;">
+        <option value="">Pilih Peranan</option>
+        <option value="pelajar">Pelajar</option>
+        <option value="pensyarah">Pensyarah</option>
+      </select>
+
+      <label for="email" style="display:block; margin-bottom:8px;">Emel</label>
+      <input type="email" id="email" placeholder="Masukkan emel anda" required style="margin-bottom:18px; display:block; width:100%;">
+
+      <label for="password" style="display:block; margin-bottom:8px;">Kata Laluan</label>
+      <input type="password" id="password" placeholder="Masukkan kata laluan" required style="margin-bottom:18px; display:block; width:100%;">
+
+      <button type="submit" class="btn-login" style="margin-bottom:18px;">Log Masuk</button>
+
+      <div class="extra-links">
+        <a href="forgotpassword.html">Lupa Kata Laluan?</a>
+        <p>Belum mempunyai akaun? <a href="register.html">Daftar Akaun</a></p>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
